@@ -8,7 +8,7 @@ This project provides a simple Electron wrapper for the GoodNotes web applicatio
 
     ```bash
     git clone https://github.com/LeonBurghardtDev/GoodNotesLinux.git
-    cd GoodNotesWeb
+    cd GoodNotesLinux
     ```
 
 2.  **Install dependencies:**
