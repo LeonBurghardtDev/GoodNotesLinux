@@ -42,13 +42,13 @@ To add GoodNotes to your application launcher, you can create a `.desktop` file.
     ```ini
     [Desktop Entry]
     Name=GoodNotes
-    Exec=/path/to/your/project/GoodNotesWeb/dist/GoodNotesWeb-linux-x64/GoodNotesWeb
-    Icon=/path/to/your/project/GoodNotesWeb/icon.png
+    Exec=/path/to/your/project/GoodNotesLinux/dist/GoodNotesWeb-linux-x64/GoodNotesWeb
+    Icon=/path/to/your/project/GoodNotesLinux/icon.png
     Type=Application
-    Categories=Office;
+    Categories=Office;Education;
     ```
 
-    **Important:** Replace `/path/to/your/project` with the actual absolute path to the `GoodNotesWeb` directory.
+    **Important:** Replace `/path/to/your/project` with the actual absolute path to the `GoodNotesLinux` directory.
 
 2.  **Install the desktop file:**
 

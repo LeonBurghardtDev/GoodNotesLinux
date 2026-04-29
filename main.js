@@ -10,7 +10,8 @@ function createWindow() {
       preload: path.join(__dirname, "preload.js"),
     },
   });
-
+  
+  mainWindow.webContents.session.setDownloadPath(app.getPath("downloads"));
   mainWindow.loadURL("https://web.goodnotes.com/");
 }
 
